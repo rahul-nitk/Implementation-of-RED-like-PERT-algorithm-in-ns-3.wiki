@@ -2,6 +2,9 @@
 
 ## Weekly progress
 ### Week 1 (September 10 - 16, 2018)
-* Completed setting up a github repo for the project.
+* Completed setting up a GitHub repo for the project.
 * Consulted the course instructor for induction.
-* Successfully installed, initialised and configured git in the local machines.
+* Successfully installed, initialized and configured git in the local machines.
+* Added ns-3 source code to the local repository.
+* Synchronized local repository with the remote repository. 
+* Learned c++ basics.
