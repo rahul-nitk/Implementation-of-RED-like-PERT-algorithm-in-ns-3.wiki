@@ -7,4 +7,4 @@
 * Successfully installed, initialized and configured git in the local machines.
 * Added ns-3 source code to the local repository.
 * Synchronized local repository with the remote repository. 
-* Learned c++ basics.
+* Started Learning C++ basics.
