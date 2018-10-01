@@ -9,5 +9,5 @@
 * Synchronized local repository with the remote repository. 
 * Started Learning C++.
 
-###Week 2 (September 16-22,2018)
+### Week 2 (September 16-22,2018)
 * Started Reading Paper related to the project.
