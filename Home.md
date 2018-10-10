@@ -1,4 +1,4 @@
- # This is a wiki for Assignment #FP6 in CS738
+                 # This is a wiki for Assignment #FP6 in CS738
 
 ## Weekly progress
 ### Week 1 (September 10 - 16, 2018)
@@ -14,13 +14,13 @@
 
 
 ### Week 3 (October 1-7,2018)
-*Learn basics of NS-3
-*Prepared doc of Research Paper
-*Consulted to the instructor to know how to proceed for implementation.
+* Learn basics of NS-3
+* Prepared doc of Research Paper
+* Consulted to the instructor to know how to proceed for implementation.
 * Setup Eclipse IDE for NS-3
 
 
 ### Week 4(October 8-14,2018)
-*Trying to understand the code of PERT
+* Trying to understand the code of PERT
 
 
