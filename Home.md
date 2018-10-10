@@ -9,5 +9,18 @@
 * Synchronized local repository with the remote repository. 
 * Started Learning C++.
 
-### Week 2 (September 16-22,2018)
+### Week 2 (September 17-23,2018)
 * Started Reading Paper related to the project.
+
+
+### Week 3 (October 1-7,2018)
+*Learn basics of NS-3
+*Prepared doc of Research Paper
+*Consulted to the instructor to know how to proceed for implementation.
+* Setup Eclipse IDE for NS-3
+
+
+### Week 4(October 8-14,2018)
+*Trying to understand the code of PERT
+
+
