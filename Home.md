@@ -1,4 +1,4 @@
-                 # This is a wiki for Assignment #FP6 in CS738
+                #   This is a wiki for Assignment #FP6 in CS738
 
 ## Weekly progress
 ### Week 1 (September 10 - 16, 2018)
