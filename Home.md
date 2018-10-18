@@ -23,7 +23,7 @@
 ### Week 4(October 8-14,2018)
 * Trying to understand the code of PERT
 * TCP_VEGAS is similar (approx) to Pert so read vegas basics.
-* Saw TCP VEGAS code   and documentation in ns-3
+* Checked the implementation of TCP VEGAS code   and documentation of Vegas in ns-3
 
 
 
