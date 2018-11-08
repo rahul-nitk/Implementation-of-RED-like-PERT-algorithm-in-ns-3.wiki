@@ -32,7 +32,7 @@
 
 ### Week 7(October 29-November 4, 2018)
 * Consulted with course instructor regarding dynamic adaption of PERT's attributes.
-* Read another research paper as instructed by Course instructor** Making a delay based protocol adaptive **By KIRAN KOTLA.
+* Read another research paper as instructed by Course instructor **Making a delay based protocol adaptive** By KIRAN KOTLA.
 * Prepared final analysis report and flowchart of the implementation.
 * Created initial tcp-red-pert.cc and tcp-red-pert.h .
 
